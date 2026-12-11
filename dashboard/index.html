@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dengue Cases Singapore — Michael Wong</title><style>:root{--navy:#0b2a4a;--teal:#0e7c86;--ink:#1c2b3a;--mut:#5a6b7a;--bg:#f4f7f9;--card:#fff;--line:#dbe5ec}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(120deg,var(--navy),var(--teal));color:#fff;padding:28px 20px}header h1{margin:0 0 6px;font-size:26px}header p{margin:0;opacity:.92;max-width:900px}
+main{max-width:1080px;margin:0 auto;padding:20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}.kpi{font-size:30px;font-weight:700;color:var(--navy)}.lab{color:var(--mut);font-size:13px}
+h2{color:var(--navy);margin:26px 0 10px}.bar-row{display:grid;grid-template-columns:150px 1fr 70px;gap:10px;align-items:center;margin:7px 0;font-size:14px}
+.track{background:#e6eef3;border-radius:6px;height:18px}.fill{background:var(--teal);height:18px;border-radius:6px;transition:width .4s}
+button{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:8px 14px;cursor:pointer;margin-right:8px}button.alt{background:#fff;color:var(--navy);border:1px solid var(--navy)}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px;border-bottom:1px solid var(--line);text-align:left}.note{background:#fff8e6;border:1px solid #ecd9a0;border-radius:10px;padding:12px 14px;font-size:14px}
+.pipe{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.step{background:#e8f3f5;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:14px}.arrow{color:var(--teal);font-weight:700}
+footer{color:var(--mut);font-size:13px;padding:20px;text-align:center}</style></head><body>
+<header><h1>Dengue Cases Singapore</h1><p>Power BI visualisation · geospatial joins, distance analysis and planning-area clustering</p></header><main>
+<div class="grid">
+<div class="card"><div class="kpi">2013–2020</div><div class="lab">Power BI dashboard coverage (file title)</div></div>
+<div class="card"><div class="kpi">11</div><div class="lab">Cleaned data tables in the model</div></div>
+<div class="card"><div class="kpi">4</div><div class="lab">Pipeline stages, raw → clustering</div></div>
+<div class="card"><div class="kpi">K-Means</div><div class="lab">Planning-area clustering (Orange)</div></div></div>
+<h2>Project</h2><div class="card"><p>A Power BI data-visualisation project on <b>dengue cases in Singapore</b>, combining daily cases and deaths with weather, population, planning areas and nearby landmarks (hawker centres, parks, water bodies) — the kind of joined view that helps see <i>where and alongside what</i> cases concentrate.</p></div>
+<h2>Pipeline (as organised in the repository)</h2><div class="card pipe"><span class="step">1 · Raw data sources</span><span class="arrow">→</span><span class="step">2 · Cleaned data sources</span><span class="arrow">→</span><span class="step">3 · Exploratory &amp; formula (Python/Excel)</span><span class="arrow">→</span><span class="step">4 · Orange K-Means</span><span class="arrow">→</span><span class="step">Power BI dashboard</span></div>
+<h2>Data themes in the cleaned model</h2><div class="card"><div class="bar-row"><span>Daily dengue cases</span><div class="track"><div class="fill" style="width:100.0%"></div></div><b>1</b></div><div class="bar-row"><span>Dengue deaths</span><div class="track"><div class="fill" style="width:100.0%"></div></div><b>1</b></div><div class="bar-row"><span>Cases with landmarks</span><div class="track"><div class="fill" style="width:100.0%"></div></div><b>1</b></div><div class="bar-row"><span>Monthly weather</span><div class="track"><div class="fill" style="width:100.0%"></div></div><b>1</b></div><div class="bar-row"><span>Yearly population</span><div class="track"><div class="fill" style="width:100.0%"></div></div><b>1</b></div><div class="bar-row"><span>Planning areas</span><div class="track"><div class="fill" style="width:100.0%"></div></div><b>1</b></div><div class="bar-row"><span>Hawker centres</span><div class="track"><div class="fill" style="width:100.0%"></div></div><b>1</b></div><div class="bar-row"><span>Parks</span><div class="track"><div class="fill" style="width:100.0%"></div></div><b>1</b></div><div class="bar-row"><span>Water bodies</span><div class="track"><div class="fill" style="width:100.0%"></div></div><b>1</b></div><div class="bar-row"><span>Greenhouse gas</span><div class="track"><div class="fill" style="width:100.0%"></div></div><b>1</b></div><div class="bar-row"><span>Year dimension</span><div class="track"><div class="fill" style="width:100.0%"></div></div><b>1</b></div><p class="lab">One bar per cleaned table (11 tables). Geospatial workbooks compute coordinate distances: case-to-case (cluster identification) and case-to-water-body/parks/hawker centres.</p></div>
+<h2>Tools &amp; methods evidenced</h2><div class="card"><table><tr><th>Tool</th><th>Role in repo</th></tr>
+<tr><td>Power BI</td><td><i>Dengue Project (2013–2020).pbix</i> + dashboard screenshots PDF</td></tr>
+<tr><td>Python</td><td>Cleaning notebooks; planning-area append and Singapore weather fetch scripts</td></tr>
+<tr><td>Excel</td><td>Coordinate-distance and exploratory analytics workbooks</td></tr>
+<tr><td>Orange Data Mining</td><td>K-Means clustering of planning areas</td></tr></table></div>
+<div class="note"><b>Verification note:</b> this dashboard describes the repository structure and tools verified on 12 Dec 2026. Case counts and findings from the Project Summary will be added after a follow-up read of the summary PDF and cleaned case data — no figures are estimated here.</div>
+</main>
+<footer>Interactive project dashboard by Michael Wong Wai Kit · Figures are taken from the project repository files cited on this page; no external data.</footer>
+<script>document.querySelectorAll('[data-toggle]').forEach(b=>b.onclick=()=>{let e=document.getElementById(b.dataset.toggle);e.style.display=e.style.display==='none'?'block':'none'})</script>
+</body></html>
